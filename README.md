@@ -3,8 +3,10 @@
 🎂 **Template Toko Kue** adalah template website modern dan responsif yang dirancang khusus untuk toko kue. Dibangun dengan HTML, CSS, dan JavaScript, template ini menyediakan tampilan elegan untuk memamerkan produk, menawarkan promo, dan memberikan pengalaman pengguna yang optimal. Cocok untuk pemilik toko kue, pengembang, atau siapa saja yang ingin menciptakan kehadiran online yang menarik.
 
 ## ✨ Fitur
-- **Tailwind CSS CDN** – Styling fleksibel tanpa harus menginstal paket tambahan.
-- **Font Awesome** – Ikon siap pakai untuk meningkatkan desain.
+- **Tailwind CSS CDN (v3.4.3)** – Styling fleksibel tanpa harus menginstal paket tambahan.
+- **Font Awesome (v6.7.2)** – Ikon siap pakai untuk meningkatkan desain.
+- **Modern UI** – Upgraded color palette (Rose) and smoother transitions.
+- **Security & Stability** – Form validation and secure external links.
 - **Galeri Produk Elegan** – Showcase produk dengan tata letak menarik.
 - **Bagian Promosi Terintegrasi** – Soroti diskon dan penawaran spesial dengan mudah.
 - **Navigasi Intuitif** – Pengalaman pengguna yang lancar.
